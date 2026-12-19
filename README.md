@@ -40,7 +40,7 @@
 
 ## 安装
 
-需要已安装 DeepSeek Harness（桌面版或 Web 版）。插件未发布到 npm，直接从 GitHub 安装：
+需要已安装 DeepSeek Harness（桌面版或 Web 版），并确保命令行环境可找到 `git`（从 GitHub 源码安装需要）。插件未发布到 npm，直接从 GitHub 安装：
 
 ```sh
 dsh plugin add github:XIEBINtech/dsh-doc-annotate

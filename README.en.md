@@ -38,7 +38,7 @@ Preview, annotate, and revise Markdown and Word documents **directly in the Deep
 
 ## Install
 
-Requires DeepSeek Harness (desktop or web). The plugin is not published to npm; install it directly from GitHub:
+Requires DeepSeek Harness (desktop or web) and a `git` executable on PATH (needed to install from GitHub source). The plugin is not published to npm; install it directly from GitHub:
 
 ```sh
 dsh plugin add github:XIEBINtech/dsh-doc-annotate
