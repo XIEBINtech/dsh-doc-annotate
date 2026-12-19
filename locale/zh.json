@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "侧栏批注",
+    "description": "在右侧栏预览 Markdown 与 Word（.docx/.docm）文档，逐段批注（改写、删除、新增、疑问、删除线）或开启修订模式直接改字，一键把所有批注和修改整理成一条指令写入输入框。",
+    "detail": "docs/DETAIL.md"
+  }
+}

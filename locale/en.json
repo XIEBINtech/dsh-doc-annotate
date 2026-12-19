@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Sidebar annotations",
+    "description": "Preview Markdown and Word (.docx/.docm) documents in the right sidebar, annotate them block by block, or switch on revision mode and edit the text in place; then send every note and edit to the composer as one instruction.",
+    "detail": "docs/DETAIL.md"
+  }
+}
